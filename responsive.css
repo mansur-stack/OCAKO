@@ -1,0 +1,417 @@
+/* ============================================
+   RESPONSIVE CSS — Professional Media Queries
+   Breakpoints:
+     Large tablet : max-width 1024px
+     Tablet       : max-width 768px
+     Mobile       : max-width 576px
+   ============================================ */
+
+/* ── LARGE TABLET (≤ 1024px) ── */
+@media (max-width: 1024px) {
+  /* Hero */
+  .hero {
+    gap: 40px;
+  }
+
+  .hero-left h1 {
+    font-size: 34px;
+  }
+
+  .hero-right img {
+    width: 260px;
+    height: 260px;
+  }
+
+  /* Trust cards */
+  .trust-card {
+    width: 22%;
+  }
+
+  /* Promo */
+  .promo-wrapper {
+    padding: 40px;
+  }
+
+  .promo-left h2 {
+    font-size: 28px;
+  }
+
+  .promo-right img {
+    width: 320px;
+  }
+
+  /* Products */
+  .call-card {
+    grid-column: span 2;
+  }
+
+  /* FAQ */
+  .faq-grid {
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  }
+
+  /* Footer */
+  .footer-top {
+    gap: 40px;
+  }
+
+  .footer-cols {
+    gap: 30px;
+  }
+}
+
+/* ── TABLET (≤ 768px) ── */
+@media (max-width: 768px) {
+  /* Top bar */
+  .top-content {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .top-left span {
+    margin-right: 10px;
+    font-size: 12px;
+  }
+
+  /* Header */
+  .header {
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 0;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .nav a {
+    margin: 4px 8px;
+    font-size: 14px;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+
+  /* Hero */
+  .hero {
+    flex-direction: column;
+    padding: 40px 0;
+    text-align: center;
+  }
+
+  .hero-left h1 {
+    font-size: 28px;
+  }
+
+  .steps {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .step {
+    max-width: 140px;
+  }
+
+  .hero-right img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+
+  /* Trust */
+  .trust {
+    padding: 60px 0;
+  }
+
+  .trust-cards {
+    justify-content: center;
+  }
+
+  .trust-card {
+    width: 40%;
+    min-width: 160px;
+  }
+
+  .guarantee-box {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    padding: 24px;
+  }
+
+  .guarantee-left {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Reviews */
+  .reviews {
+    padding: 60px 0;
+  }
+
+  .review-card {
+    width: 100%;
+    max-width: 440px;
+  }
+
+  /* Promo */
+  .promo-wrapper {
+    flex-direction: column;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .badge {
+    justify-content: center;
+  }
+
+  .promo-left h2 {
+    font-size: 26px;
+  }
+
+  .promo-right img {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  /* Products */
+  .call-card {
+    grid-column: span 1;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .call-right {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* FAQ */
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Partners */
+  .partners {
+    padding: 16px 20px;
+    gap: 24px;
+  }
+
+  .partners img {
+    height: 28px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 40px 20px 24px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .footer-cols {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .strah-wrap {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-bottom a {
+    margin-left: 10px;
+  }
+}
+
+/* ── MOBILE (≤ 576px) ── */
+@media (max-width: 576px) {
+  /* Container */
+  .container {
+    width: 95%;
+  }
+
+  /* Top bar */
+  .top-left {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+  }
+
+  .top-left span {
+    margin-right: 0;
+  }
+
+  /* Header */
+  .logo img {
+    width: 40px;
+  }
+
+  .nav a {
+    font-size: 13px;
+    margin: 3px 6px;
+  }
+
+  .primary-btn {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 30px 0;
+  }
+
+  .hero-left h1 {
+    font-size: 24px;
+  }
+
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step {
+    max-width: 100%;
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .circle {
+    flex-shrink: 0;
+    margin-bottom: 0;
+  }
+
+  /* Trust */
+  .trust {
+    padding: 40px 0;
+  }
+
+  .trust-title {
+    font-size: 22px;
+  }
+
+  .trust-card {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .percent {
+    font-size: 36px;
+  }
+
+  .exclamation {
+    font-size: 40px;
+  }
+
+  /* Reviews */
+  .reviews {
+    padding: 40px 0;
+  }
+
+  .reviews-title {
+    font-size: 24px;
+  }
+
+  .review-platforms {
+    gap: 10px;
+  }
+
+  .platform {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  /* Promo */
+  .promo {
+    padding: 40px 0;
+  }
+
+  .promo-wrapper {
+    padding: 28px 20px;
+    border-radius: 18px;
+  }
+
+  .promo-left h2 {
+    font-size: 22px;
+  }
+
+  .promo-btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px 20px;
+  }
+
+  /* Products */
+  .products {
+    padding: 40px 0;
+  }
+
+  .products-title {
+    font-size: 24px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .call-card {
+    grid-column: span 1;
+  }
+
+  /* FAQ */
+  .faq {
+    padding: 40px 0;
+  }
+
+  .faq-title {
+    font-size: 24px;
+  }
+
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Footer */
+  .footer-nav a {
+    font-size: 12px;
+    padding: 8px 14px;
+  }
+
+  .phone {
+    font-size: 20px;
+  }
+
+  .pay-methods {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
